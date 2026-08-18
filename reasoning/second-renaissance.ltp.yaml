@@ -1,0 +1,370 @@
+# Candidate conversion of the two Second Renaissance whitepapers.
+# A machine wrote this from the PDFs; nothing here is ratified.
+# See second-renaissance.report.md for every judgment call and omission.
+ltp:
+  schema_version: "1.0"
+  project_id: second-renaissance
+  title: A Second Renaissance in the foundational views and values of globalised civilisation
+
+  entities:
+    # --- Goal -------------------------------------------------------------
+    - id: g-e-second-renaissance
+      tree: goal
+      statement: "A Second Renaissance transforms the foundational views and values of globalised civilisation towards a wiser future."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=3", author: "Life Itself" }
+    - id: g-e-awakening-society
+      tree: goal
+      statement: "An awakening society orients towards interconnected life, personal and collective flourishing, and inner rather than material growth."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=2", author: "Life Itself" }
+    - id: g-e-conscious-transition
+      tree: goal
+      statement: "Humanity participates consciously in the transition to the next paradigmatic stage of flourishing."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=3", author: "Life Itself" }
+    - id: g-e-accurate-diagnosis
+      tree: goal
+      statement: "Diagnosis of the interconnected crises reaches their foundations rather than their symptoms."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=3", author: "Life Itself" }
+    - id: g-e-inner-and-outer
+      tree: goal
+      statement: "A wholesome transition prioritises the human inner world as well as the outer structures of society."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=3", author: "Life Itself" }
+    - id: g-e-embodied-practice
+      tree: goal
+      statement: "Pragmatic ways to embody and enact new ideas in shared life matter as much as the ideas themselves."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=3", author: "Life Itself" }
+    - id: g-e-shared-understanding
+      tree: goal
+      statement: "A shared understanding of the current cultural foundation, and of how it arose, is in place."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=10", author: "Life Itself" }
+
+    # --- Current reality --------------------------------------------------
+    - id: r-e-cracks
+      tree: current_reality
+      statement: "Visible and growing cracks are appearing in planetary civilization, from climate crisis and populism to rising inequality and AI risk."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=3", author: "Life Itself" }
+    - id: r-e-interventions-failing
+      tree: current_reality
+      statement: "Interventions against the major threats facing globalized modern civilisation are not working well."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=6", author: "Life Itself" }
+    - id: r-e-ecological-breakdown
+      tree: current_reality
+      statement: "Humanity has exploited the planet to the point of ecological breakdown."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=22", author: "Life Itself" }
+    - id: r-e-social-fragmentation
+      tree: current_reality
+      statement: "Individualism and personal freedom have descended into social fragmentation and competitive consumption."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=22", author: "Life Itself" }
+    - id: r-e-meaning-deficit
+      tree: current_reality
+      statement: "Empiricism has descended into disenchantment of the material world and a widespread deficit of meaning."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=22", author: "Life Itself" }
+    - id: r-e-truth-breakdown
+      tree: current_reality
+      statement: "Agreement on what counts as truth has broken down between modern absolutist and postmodern relativist conceptions of reality."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=23", author: "Life Itself" }
+    - id: r-e-pockets-small
+      tree: current_reality
+      statement: "Pockets pursuing paradigmatic transition remain small and scattered."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=7", author: "Life Itself" }
+    - id: r-e-modern-logic-created
+      tree: current_reality
+      statement: "The Modern logic and value systems that created the current crises cannot address them."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=3", author: "Life Itself" }
+    - id: r-e-inner-dismissed
+      tree: current_reality
+      statement: "Modern society deprioritises and dismisses as less real the content of the subjective inner world."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=20", author: "Life Itself" }
+    - id: r-e-paradigmatic-blindness
+      tree: current_reality
+      statement: "A lack of focus on inner realities has produced a paradigmatic blindness to the ways inner conditions shape outer systems."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=21", author: "Life Itself" }
+    - id: r-e-only-measurable
+      tree: current_reality
+      statement: "Emphasis on empiricism has led modern culture to treat as real only what can be measured."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=11", author: "Life Itself" }
+    - id: r-e-cross-paradigm-friction
+      tree: current_reality
+      statement: "Significant friction arises from the coexistence of premodern, modern and postmodern paradigms in one society."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=15", author: "Life Itself" }
+    - id: r-e-views-invisible
+      tree: current_reality
+      statement: "People perceive reality without awareness of the mental models that deliver it to perception."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=8", author: "Life Itself" }
+    - id: r-e-separateness
+      tree: current_reality
+      statement: "A narrative of separateness and disconnection underpins social alienation and the destruction of complex living systems."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=22", author: "Life Itself" }
+    - id: r-e-modernity-dying
+      tree: current_reality
+      statement: "The cultural paradigm of Modernity is dying while still dominant globally."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=3", author: "Life Itself" }
+
+    # --- Conflict ---------------------------------------------------------
+    - id: c-e-decide-well
+      tree: conflict
+      statement: "Groups pursuing cultural transition make good decisions together."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=11", author: "Life Itself" }
+    - id: c-e-need-decisiveness
+      tree: conflict
+      statement: "A group reaches decisions rather than remaining hamstrung."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=11", author: "Life Itself" }
+    - id: c-e-need-enfranchisement
+      tree: conflict
+      statement: "The views of everyone affected count in a group's decision."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=11", author: "Life Itself" }
+    - id: c-e-hierarchical
+      tree: conflict
+      statement: "Decisions are made by those in charge, with little obligation to take the views of others into account."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=10", author: "Life Itself" }
+    - id: c-e-consensus
+      tree: conflict
+      statement: "Consensus is sought before any decision can be made."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=11", author: "Life Itself" }
+    - id: c-e-wisdom-skills
+      tree: conflict
+      statement: "Groups cultivate wisdom skills such as de-centering and perspective-taking."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=11", author: "Life Itself" }
+
+    # --- Future reality ---------------------------------------------------
+    - id: f-e-conscious-evolution
+      tree: future_reality
+      statement: "Humanity practises conscious cultural evolution: awareness of paradigms themselves, and collective effort to seed regenerative views and values."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=24", author: "Life Itself" }
+    - id: f-e-cultivate-networks
+      tree: future_reality
+      statement: "Networks of people and initiatives are cultivated in which new paradigmatic thinking, being and acting can flourish."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=4", author: "Life Itself" }
+    - id: f-e-inner-development
+      tree: future_reality
+      statement: "Pockets cultivate inner development: the intentional deepening of self- and other-understanding and of faculties of mind and heart."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=10", author: "Life Itself" }
+    - id: f-e-interbeing
+      tree: future_reality
+      statement: "Social architecture reflects a profoundly interdependent relationship to other people and to the planet."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=33", author: "Life Itself" }
+    - id: f-e-greater-wellbeing
+      tree: future_reality
+      statement: "Human flourishing follows from cultivated inner capacities."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=11", author: "Life Itself" }
+    - id: f-e-new-institutions
+      tree: future_reality
+      statement: "New structures and institutions are co-created without the dysfunction associated with flat or wholly hierarchical organisation."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=11", author: "Life Itself" }
+    - id: f-e-critical-mass
+      tree: future_reality
+      statement: "Robust pockets propagate ideas among mainstream society and reach a critical mass beyond which culture at large is transformed."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=12", author: "Life Itself" }
+    - id: f-e-preserve-ideas
+      tree: future_reality
+      statement: "Pockets select and preserve desirable ideas throughout the continued decline of existing culture."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=12", author: "Life Itself" }
+
+    # --- Prerequisite -----------------------------------------------------
+    - id: p-e-robust-pockets
+      tree: prerequisite
+      statement: "Pockets are economically and culturally self-sustaining."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=10", author: "Life Itself" }
+    - id: p-e-cannot-model-future
+      tree: prerequisite
+      statement: "Pioneer communities cannot accurately model how to function sustainably under a completely different set of future operating conditions."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=10", author: "Life Itself" }
+    - id: p-e-replicable-principles
+      tree: prerequisite
+      statement: "The practice of a pocket translates into replicable principles."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=10", author: "Life Itself" }
+    - id: p-e-trust-route
+      tree: prerequisite
+      statement: "Social and economic trust between people supports committed transition from community to pocket."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=10", author: "Life Itself" }
+    - id: p-e-distortion
+      tree: prerequisite
+      statement: "Corrupt, charismatic leaders flourish in intentional communities."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=10", author: "Life Itself" }
+    - id: p-e-accountability
+      tree: prerequisite
+      statement: "Communities hold high integrity, intelligent design and strong accountability."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=10", author: "Life Itself" }
+    - id: p-e-conformity-pressure
+      tree: prerequisite
+      statement: "Day-to-day life generates friction and pressure to conform to the status quo."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=6", author: "Life Itself" }
+    - id: p-e-threshold-interaction
+      tree: prerequisite
+      statement: "Participants hold a minimum threshold of interaction with others who share a common purpose of transition."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=6", author: "Life Itself" }
+    - id: p-e-knowledge-action-gap
+      tree: prerequisite
+      statement: "New knowledge does not automatically transform into new behaviour and outcomes."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=33", author: "Life Itself" }
+    - id: p-e-embodying-practices
+      tree: prerequisite
+      statement: "Practices and ways of life integrate and embody new values in new forms of civilisation."
+      provenance: { path: "Second Renaissance Whitepaper 1 - What and Why (2).pdf#page=33", author: "Life Itself" }
+    - id: p-e-valueception-risk
+      tree: prerequisite
+      statement: "Readmitting ways of knowing value beyond objective calculation can lead quickly to dark places."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=11", author: "Life Itself" }
+    - id: p-e-collective-skill
+      tree: prerequisite
+      statement: "Groups hold genuine collective skill and subtlety in ways of knowing beyond calculation."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=11", author: "Life Itself" }
+    - id: p-e-value-beyond-measure
+      tree: prerequisite
+      statement: "Ways of establishing value that go beyond calculation and measurement are available."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=11", author: "Life Itself" }
+
+    # --- Transition -------------------------------------------------------
+    - id: t-e-mainstream-interactions
+      tree: transition
+      statement: "The bulk of a person's interactions are with people who do not share a commitment to transition."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=6", author: "Life Itself" }
+    - id: t-e-need-alternative-support
+      tree: transition
+      statement: "Alternative approaches and attitudes are difficult to sustain without regular interaction with people who share them."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=6", author: "Life Itself" }
+    - id: t-e-form-pockets
+      tree: transition
+      statement: "People form pockets as conscious co-living, neighbourhoods, enterprises or online groups."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=6", author: "Life Itself" }
+    - id: t-e-cultural-activism
+      tree: transition
+      statement: "Groups write articles and papers, create art, host events, publish philosophy and attend political demonstrations."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=12", author: "Life Itself" }
+    - id: t-e-engage-mainstream
+      tree: transition
+      statement: "Pockets engage mainstream culture to build understanding and recruit support for core ideas."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=12", author: "Life Itself" }
+    - id: t-e-meta-narrative
+      tree: transition
+      statement: "Cultural activism generates a meta-narrative around which a movement can cohere."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=12", author: "Life Itself" }
+    - id: t-e-surprise-mindsets
+      tree: transition
+      statement: "Intervention surprises people out of conventional mindsets and invites them to consider alternative cultural principles."
+      provenance: { path: "Second Renaissance Whitepaper 2 - How.pdf#page=12", author: "Life Itself" }
+
+  designations:
+    - { id: g-d-second-renaissance, entity_id: g-e-second-renaissance, role: goal }
+    - { id: g-d-awakening-society, entity_id: g-e-awakening-society, role: critical_success_factor, parent_designation_id: g-d-second-renaissance }
+    - { id: g-d-conscious-transition, entity_id: g-e-conscious-transition, role: critical_success_factor, parent_designation_id: g-d-second-renaissance }
+    - { id: g-d-accurate-diagnosis, entity_id: g-e-accurate-diagnosis, role: critical_success_factor, parent_designation_id: g-d-second-renaissance }
+    - { id: g-d-inner-and-outer, entity_id: g-e-inner-and-outer, role: necessary_condition, parent_designation_id: g-d-conscious-transition }
+    - { id: g-d-embodied-practice, entity_id: g-e-embodied-practice, role: necessary_condition, parent_designation_id: g-d-conscious-transition }
+    - { id: g-d-shared-understanding, entity_id: g-e-shared-understanding, role: necessary_condition, parent_designation_id: g-d-accurate-diagnosis }
+
+    - { id: r-d-cracks, entity_id: r-e-cracks, role: undesirable_effect }
+    - { id: r-d-interventions-failing, entity_id: r-e-interventions-failing, role: undesirable_effect }
+    - { id: r-d-ecological-breakdown, entity_id: r-e-ecological-breakdown, role: undesirable_effect }
+    - { id: r-d-social-fragmentation, entity_id: r-e-social-fragmentation, role: undesirable_effect }
+    - { id: r-d-meaning-deficit, entity_id: r-e-meaning-deficit, role: undesirable_effect }
+    - { id: r-d-truth-breakdown, entity_id: r-e-truth-breakdown, role: undesirable_effect }
+    - { id: r-d-pockets-small, entity_id: r-e-pockets-small, role: undesirable_effect }
+    - { id: r-d-modern-logic-created, entity_id: r-e-modern-logic-created, role: intermediate_cause }
+    - { id: r-d-inner-dismissed, entity_id: r-e-inner-dismissed, role: intermediate_cause }
+    - { id: r-d-paradigmatic-blindness, entity_id: r-e-paradigmatic-blindness, role: intermediate_cause }
+    - { id: r-d-only-measurable, entity_id: r-e-only-measurable, role: intermediate_cause }
+    - { id: r-d-cross-paradigm-friction, entity_id: r-e-cross-paradigm-friction, role: intermediate_cause }
+    - { id: r-d-views-invisible, entity_id: r-e-views-invisible, role: root_cause }
+    - { id: r-d-separateness, entity_id: r-e-separateness, role: root_cause }
+    - { id: r-d-modernity-dying, entity_id: r-e-modernity-dying, role: critical_root_cause }
+
+    - { id: c-d-decide-well, entity_id: c-e-decide-well, role: cloud_objective }
+    - { id: c-d-need-decisiveness, entity_id: c-e-need-decisiveness, role: cloud_requirement, parent_designation_id: c-d-decide-well }
+    - { id: c-d-need-enfranchisement, entity_id: c-e-need-enfranchisement, role: cloud_requirement, parent_designation_id: c-d-decide-well }
+    - { id: c-d-hierarchical, entity_id: c-e-hierarchical, role: cloud_prerequisite, parent_designation_id: c-d-need-decisiveness }
+    - { id: c-d-consensus, entity_id: c-e-consensus, role: cloud_prerequisite, parent_designation_id: c-d-need-enfranchisement }
+    - { id: c-d-wisdom-skills, entity_id: c-e-wisdom-skills, role: injection }
+
+    - { id: f-d-conscious-evolution, entity_id: f-e-conscious-evolution, role: injection }
+    - { id: f-d-cultivate-networks, entity_id: f-e-cultivate-networks, role: injection }
+    - { id: f-d-inner-development, entity_id: f-e-inner-development, role: injection }
+    - { id: f-d-interbeing, entity_id: f-e-interbeing, role: injection }
+    - { id: f-d-greater-wellbeing, entity_id: f-e-greater-wellbeing, role: desired_effect }
+    - { id: f-d-new-institutions, entity_id: f-e-new-institutions, role: desired_effect }
+    - { id: f-d-critical-mass, entity_id: f-e-critical-mass, role: desired_effect }
+    - { id: f-d-preserve-ideas, entity_id: f-e-preserve-ideas, role: observation }
+
+    - { id: p-d-robust-pockets, entity_id: p-e-robust-pockets, role: implementation_objective }
+    - { id: p-d-cannot-model-future, entity_id: p-e-cannot-model-future, role: obstacle }
+    - { id: p-d-replicable-principles, entity_id: p-e-replicable-principles, role: intermediate_objective }
+    - { id: p-d-trust-route, entity_id: p-e-trust-route, role: intermediate_objective }
+    - { id: p-d-distortion, entity_id: p-e-distortion, role: obstacle }
+    - { id: p-d-accountability, entity_id: p-e-accountability, role: intermediate_objective }
+    - { id: p-d-conformity-pressure, entity_id: p-e-conformity-pressure, role: obstacle }
+    - { id: p-d-threshold-interaction, entity_id: p-e-threshold-interaction, role: intermediate_objective }
+    - { id: p-d-knowledge-action-gap, entity_id: p-e-knowledge-action-gap, role: obstacle }
+    - { id: p-d-embodying-practices, entity_id: p-e-embodying-practices, role: intermediate_objective }
+    - { id: p-d-valueception-risk, entity_id: p-e-valueception-risk, role: obstacle }
+    - { id: p-d-collective-skill, entity_id: p-e-collective-skill, role: intermediate_objective }
+    - { id: p-d-value-beyond-measure, entity_id: p-e-value-beyond-measure, role: intermediate_objective }
+
+    - { id: t-d-mainstream-interactions, entity_id: t-e-mainstream-interactions, role: transition_existing_reality }
+    - { id: t-d-need-alternative-support, entity_id: t-e-need-alternative-support, role: transition_need }
+    - { id: t-d-form-pockets, entity_id: t-e-form-pockets, role: transition_action }
+    - { id: t-d-cultural-activism, entity_id: t-e-cultural-activism, role: transition_action }
+    - { id: t-d-engage-mainstream, entity_id: t-e-engage-mainstream, role: transition_action }
+    - { id: t-d-meta-narrative, entity_id: t-e-meta-narrative, role: transition_expected_effect }
+    - { id: t-d-surprise-mindsets, entity_id: t-e-surprise-mindsets, role: observation }
+
+  relationships:
+    - { id: g-rel-awakening-necessary, tree: goal, kind: necessary_for, from_entity_ids: [g-e-awakening-society], to_entity_id: g-e-second-renaissance }
+    - { id: g-rel-transition-necessary, tree: goal, kind: necessary_for, from_entity_ids: [g-e-conscious-transition], to_entity_id: g-e-second-renaissance }
+    - { id: g-rel-diagnosis-necessary, tree: goal, kind: necessary_for, from_entity_ids: [g-e-accurate-diagnosis], to_entity_id: g-e-second-renaissance }
+    - { id: g-rel-inner-necessary, tree: goal, kind: necessary_for, from_entity_ids: [g-e-inner-and-outer], to_entity_id: g-e-conscious-transition }
+    - { id: g-rel-embodied-necessary, tree: goal, kind: necessary_for, from_entity_ids: [g-e-embodied-practice], to_entity_id: g-e-conscious-transition }
+    - { id: g-rel-understanding-necessary, tree: goal, kind: necessary_for, from_entity_ids: [g-e-shared-understanding], to_entity_id: g-e-accurate-diagnosis }
+
+    - { id: r-rel-modernity-causes-cracks, tree: current_reality, kind: causes, from_entity_ids: [r-e-modernity-dying], to_entity_id: r-e-cracks }
+    - { id: r-rel-logic-causes-failing, tree: current_reality, kind: causes, from_entity_ids: [r-e-modern-logic-created], to_entity_id: r-e-interventions-failing }
+    - { id: r-rel-blindness-contributes-failing, tree: current_reality, kind: contributes_to, from_entity_ids: [r-e-paradigmatic-blindness], to_entity_id: r-e-interventions-failing }
+    - { id: r-rel-inner-causes-blindness, tree: current_reality, kind: causes, from_entity_ids: [r-e-inner-dismissed], to_entity_id: r-e-paradigmatic-blindness }
+    - { id: r-rel-invisible-contributes-blindness, tree: current_reality, kind: contributes_to, from_entity_ids: [r-e-views-invisible], to_entity_id: r-e-paradigmatic-blindness }
+    - { id: r-rel-measurable-causes-inner, tree: current_reality, kind: causes, from_entity_ids: [r-e-only-measurable], to_entity_id: r-e-inner-dismissed }
+    - { id: r-rel-measurable-causes-meaning, tree: current_reality, kind: causes, from_entity_ids: [r-e-only-measurable], to_entity_id: r-e-meaning-deficit }
+    - { id: r-rel-separateness-causes-fragmentation, tree: current_reality, kind: causes, from_entity_ids: [r-e-separateness], to_entity_id: r-e-social-fragmentation }
+    - { id: r-rel-separateness-causes-ecological, tree: current_reality, kind: causes, from_entity_ids: [r-e-separateness], to_entity_id: r-e-ecological-breakdown }
+    - { id: r-rel-friction-causes-truth, tree: current_reality, kind: causes, from_entity_ids: [r-e-cross-paradigm-friction], to_entity_id: r-e-truth-breakdown }
+
+    - { id: c-rel-decisiveness-necessary, tree: conflict, kind: necessary_for, from_entity_ids: [c-e-need-decisiveness], to_entity_id: c-e-decide-well }
+    - { id: c-rel-enfranchisement-necessary, tree: conflict, kind: necessary_for, from_entity_ids: [c-e-need-enfranchisement], to_entity_id: c-e-decide-well }
+    - { id: c-rel-conflict, tree: conflict, kind: conflicts_with, from_entity_ids: [c-e-hierarchical], to_entity_id: c-e-consensus }
+
+    - { id: f-rel-inner-necessary-wellbeing, tree: future_reality, kind: necessary_for, from_entity_ids: [f-e-inner-development], to_entity_id: f-e-greater-wellbeing }
+    - { id: f-rel-inner-necessary-institutions, tree: future_reality, kind: necessary_for, from_entity_ids: [f-e-inner-development], to_entity_id: f-e-new-institutions }
+    - { id: f-rel-inner-enables-interbeing, tree: future_reality, kind: enables, from_entity_ids: [f-e-inner-development], to_entity_id: f-e-interbeing }
+    - { id: f-rel-networks-enables-mass, tree: future_reality, kind: enables, from_entity_ids: [f-e-cultivate-networks], to_entity_id: f-e-critical-mass }
+
+    - { id: p-rel-accountability-overcomes-distortion, tree: prerequisite, kind: overcomes, from_entity_ids: [p-e-accountability], to_entity_id: p-e-distortion }
+    - { id: p-rel-accountability-necessary-robust, tree: prerequisite, kind: necessary_for, from_entity_ids: [p-e-accountability], to_entity_id: p-e-robust-pockets }
+    - { id: p-rel-threshold-overcomes-conformity, tree: prerequisite, kind: overcomes, from_entity_ids: [p-e-threshold-interaction], to_entity_id: p-e-conformity-pressure }
+    - { id: p-rel-replicable-overcomes-model, tree: prerequisite, kind: overcomes, from_entity_ids: [p-e-replicable-principles], to_entity_id: p-e-cannot-model-future }
+    - { id: p-rel-trust-enables-replicable, tree: prerequisite, kind: enables, from_entity_ids: [p-e-trust-route], to_entity_id: p-e-replicable-principles }
+    - { id: p-rel-practices-overcomes-gap, tree: prerequisite, kind: overcomes, from_entity_ids: [p-e-embodying-practices], to_entity_id: p-e-knowledge-action-gap }
+    - { id: p-rel-skill-overcomes-risk, tree: prerequisite, kind: overcomes, from_entity_ids: [p-e-collective-skill], to_entity_id: p-e-valueception-risk }
+    - { id: p-rel-skill-necessary-value, tree: prerequisite, kind: necessary_for, from_entity_ids: [p-e-collective-skill], to_entity_id: p-e-value-beyond-measure }
+
+    - { id: t-rel-activism-produces-narrative, tree: transition, kind: produces, from_entity_ids: [t-e-cultural-activism], to_entity_id: t-e-meta-narrative }
+
+  assumptions:
+    - id: r-asm-foundational
+      relationship_id: r-rel-modernity-causes-cracks
+      statement: "The crises share root causes that are foundational rather than technical, so without attention to those causes the same problems keep recurring."
+    - id: c-asm-tradeoff
+      relationship_id: c-rel-conflict
+      statement: "Enfranchising everyone in a decision costs a group its ability to decide."
+    - id: f-asm-networks-first
+      relationship_id: f-rel-networks-enables-mass
+      statement: "The initial phase of conscious cultural transition is the cultivation of networks rather than direct political action."
+    - id: p-asm-short-term-flourishing
+      relationship_id: p-rel-trust-enables-replicable
+      statement: "A pocket has to become economically and culturally sustainable even to flourish in the short term."
+
+  assessments:
+    - id: r-as-modernity-root
+      kind: critical_root_cause
+      tree: current_reality
+      statement: "A dying cultural paradigm, Modernity, lies at the very root of the challenges civilisation now faces."
+      subject_ids: [r-d-modernity-dying]
+      depends_on: [r-rel-modernity-causes-cracks, r-d-cracks]
+
+  changes: []
